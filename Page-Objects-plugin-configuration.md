@@ -4,7 +4,7 @@ The Page Objects plugin can be configured by adding a `pageObjects` object to a 
 
 For example:
 
-```
+```javascript
 // tractor.conf.js
 module.exports = {
     // ...
